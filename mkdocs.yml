@@ -1,0 +1,128 @@
+site_name: Spring Boot From Scratch
+site_description: API REST per la gestione di progetti e task — Spring Boot 3 + Java 21
+site_author: Federico Calò
+site_url: https://fedcal.github.io/Spring-Boot-From-Scratch/
+
+repo_name: fedcal/Spring-Boot-From-Scratch
+repo_url: https://github.com/fedcal/Spring-Boot-From-Scratch
+edit_uri: edit/main/docs/
+
+copyright: >
+  Copyright &copy; 2026 Federico Calò —
+  <a href="https://federicocalo.dev">federicocalo.dev</a> ·
+  Distribuito sotto licenza
+  <a href="https://github.com/fedcal/Spring-Boot-From-Scratch/blob/main/LICENSE">MIT</a>
+
+theme:
+  name: material
+  language: it
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Passa al tema scuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: Passa al tema chiaro
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+    view: material/eye
+
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://federicocalo.dev
+      name: federicocalo.dev
+    - icon: fontawesome/brands/github
+      link: https://github.com/fedcal
+      name: GitHub
+  generator: false
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search:
+      lang: it
+  - git-revision-date-localized:
+      enable_creation_date: true
+      type: date
+      fallback_to_build_date: true
+  - minify:
+      minify_html: true
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Architettura: architecture.md
+  - API:
+      - Reference: api/index.md
+  - Guida step-by-step:
+      - Indice: steps/index.md
+      - 01 — REST skeleton: steps/step-01.md
+      - 02 — Bean Validation: steps/step-02.md
+      - 03 — JPA + Flyway: steps/step-03.md
+      - 04 — Service layer: steps/step-04.md
+      - 05 — Domain logic: steps/step-05.md
+      - 06 — Error handling RFC 7807: steps/step-06.md
+      - 07 — Testing + Testcontainers: steps/step-07.md
+      - 08 — Observability: steps/step-08.md
+      - 09 — OpenAPI: steps/step-09.md
+      - 10 — Docker + compose: steps/step-10.md
+      - 11 — CI/CD GitHub Actions: steps/step-11.md
+      - 12 — Docs su Pages: steps/step-12.md
+  - Architettura decisionale:
+      - ADR Index: adr/index.md
+      - ADR-0001 Clean Architecture: adr/0001-clean-architecture.md
+      - ADR-0002 RFC 7807 ProblemDetail: adr/0002-rfc7807-problem-details.md
+      - ADR-0003 PostgreSQL via Testcontainers: adr/0003-testcontainers-over-h2.md
+  - Diagrammi C4: c4/index.md
+  - Troubleshooting: troubleshooting.md
+  - Glossario: glossary.md

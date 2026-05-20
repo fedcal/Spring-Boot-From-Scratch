@@ -1,0 +1,12 @@
+.git
+.github
+.idea
+.vscode
+target
+build
+docs
+site
+.venv
+*.md
+!README.md
+.mvn/wrapper/maven-wrapper.jar

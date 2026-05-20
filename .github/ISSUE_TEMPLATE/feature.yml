@@ -1,0 +1,39 @@
+name: ✨ Feature request
+description: Proponi una nuova feature o miglioramento
+title: "[feat]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema / motivazione
+      description: Qual è il problema o l'opportunità che questa feature risolve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta
+      description: Descrivi la soluzione che vorresti vedere.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative considerate
+      description: Hai pensato ad altre soluzioni? Perché sono state scartate?
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Codice applicazione
+        - Documentazione
+        - CI/CD
+        - Step didattico nuovo
+        - Altro
+    validations:
+      required: true

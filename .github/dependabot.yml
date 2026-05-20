@@ -1,0 +1,32 @@
+version: 2
+updates:
+  - package-ecosystem: maven
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: Europe/Rome
+    open-pull-requests-limit: 10
+    labels:
+      - dependencies
+      - java
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: Europe/Rome
+    labels:
+      - dependencies
+      - ci
+
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: monthly
+    labels:
+      - dependencies
+      - docs

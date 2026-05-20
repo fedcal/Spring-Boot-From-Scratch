@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 Sito autore
+    url: https://federicocalo.dev
+    about: Visita federicocalo.dev per contatti, articoli e altri progetti.
+  - name: 💬 Discussioni
+    url: https://github.com/fedcal/Spring-Boot-From-Scratch/discussions
+    about: Domande, idee e dubbi non bloccanti — usa Discussions, non Issues.
+  - name: 🔐 Vulnerabilità di sicurezza
+    url: https://github.com/fedcal/Spring-Boot-From-Scratch/security/advisories/new
+    about: Segnala vulnerabilità in privato — NON aprire issue pubbliche.

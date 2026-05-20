@@ -1,0 +1,69 @@
+name: 🐛 Bug report
+description: Segnala un bug nel codice o nella documentazione
+title: "[bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per la segnalazione! Compila il modulo con il maggior dettaglio possibile.
+        Per vulnerabilità di sicurezza usa il canale privato — vedi [SECURITY.md](https://github.com/fedcal/Spring-Boot-From-Scratch/blob/main/SECURITY.md).
+
+  - type: input
+    id: version
+    attributes:
+      label: Versione / commit
+      description: Tag, branch o commit SHA in cui hai riprodotto il bug
+      placeholder: "main @ abc1234 oppure v0.1.0 oppure step-03-jpa"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Cosa è successo?
+      description: Descrivi il bug.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Cosa ti aspettavi?
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Step per riprodurre
+      placeholder: |
+        1. `git checkout step-03-jpa`
+        2. `./mvnw spring-boot:run`
+        3. `curl …`
+        4. Errore: …
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log / stack trace
+      render: shell
+
+  - type: input
+    id: env
+    attributes:
+      label: Ambiente
+      description: OS, JDK, Maven, Docker
+      placeholder: "Ubuntu 24.04, JDK 21.0.5 Temurin, Maven 3.9.9, Docker 27.3"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Conferme
+      options:
+        - label: Ho letto la [troubleshooting guide](https://fedcal.github.io/Spring-Boot-From-Scratch/troubleshooting/) e cercato issue duplicate
+          required: true

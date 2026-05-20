@@ -1,0 +1,41 @@
+name: 📘 Feedback su uno step
+description: Hai completato uno step? Segnalaci cosa ha funzionato e cosa no.
+title: "[step-NN]: "
+labels: ["feedback", "docs"]
+body:
+  - type: input
+    id: step
+    attributes:
+      label: Step
+      description: Quale step stai recensendo?
+      placeholder: "step-03-jpa"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficoltà percepita
+      options:
+        - Troppo facile
+        - Giusta
+        - Troppo difficile
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-worked
+    attributes:
+      label: Cosa ha funzionato bene
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-didnt
+    attributes:
+      label: Cosa è risultato confuso o mancante
+
+  - type: textarea
+    id: suggestions
+    attributes:
+      label: Suggerimenti per migliorare lo step

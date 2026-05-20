@@ -1,0 +1,69 @@
+# Build
+target/
+build/
+out/
+bin/
+*.class
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+dependency-reduced-pom.xml
+
+# Spring Boot
+*.original
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+
+# IDE - NetBeans
+nb-configuration.xml
+nbproject/private/
+nbactions.xml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Coverage
+.jacoco/
+
+# MkDocs / Python
+site/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.python-version
+
+# GraalVM native image
+*.nib
+
+# Secrets / local config
+.env
+.env.local
+application-local.yml
+application-local.properties
+
+# Misc
+*.swp
+*.swo
+*~
