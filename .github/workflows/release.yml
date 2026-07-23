@@ -31,7 +31,7 @@ jobs:
         run: ./mvnw -B -ntp -DskipTests package
 
       - name: Upload JAR
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: jar-${{ matrix.os }}
           path: target/*.jar
