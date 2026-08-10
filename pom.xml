@@ -50,7 +50,7 @@
         <!-- Locale: solo unit test (no Docker) sostiene ~45%. In CI con Testcontainers attivi
              la copertura sale stabilmente sopra il 75%. -->
         <jacoco.minimum.coverage>0.40</jacoco.minimum.coverage>
-        <springdoc.version>2.6.0</springdoc.version>
+        <springdoc.version>3.1.0</springdoc.version>
     </properties>
 
     <dependencies>
